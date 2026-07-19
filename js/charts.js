@@ -30,7 +30,8 @@ App.Graficos = (function () {
       borda: estilos.getPropertyValue("--cor-borda").trim(),
       recebido: estilos.getPropertyValue("--cor-recebido").trim(),
       investido: estilos.getPropertyValue("--cor-investido").trim(),
-      gasto: estilos.getPropertyValue("--cor-gasto").trim()
+      gasto: estilos.getPropertyValue("--cor-gasto").trim(),
+      destaque: estilos.getPropertyValue("--cor-destaque").trim()
     };
   }
 
