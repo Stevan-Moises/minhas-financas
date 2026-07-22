@@ -1559,7 +1559,7 @@ h3 {
   color: var(--cor-texto-suave);
 }
 
-.campo-formulario input,
+.campo-formulario input:not(.oculto-visualmente),
 .campo-formulario select,
 .campo-formulario textarea {
   width: 100%;
