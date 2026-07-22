@@ -1,11 +1,11 @@
 /* ===================================================================
-   PERCENTUAIS.JS
-   ---------------------------------------------------------------
-   Mostra como o dinheiro recebido no mês se divide entre investido,
-   gasto e saldo (em porcentagem), além do detalhamento de gasto e
-   investimento por categoria. Só renderiza — todo cálculo de totais
-   já existe em App.Transacoes.
-   =================================================================== */
+  PERCENTUAIS.JS
+  ---------------------------------------------------------------
+  Mostra como o dinheiro recebido no mês se divide entre investido,
+  gasto e saldo (em porcentagem), além do detalhamento de gasto e
+  investimento por categoria. Só renderiza — todo cálculo de totais
+  já existe em App.Transacoes.
+  =================================================================== */
 
 window.App = window.App || {};
 

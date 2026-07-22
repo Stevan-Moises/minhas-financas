@@ -1,12 +1,12 @@
 /* ===================================================================
-   FEEDBACK.JS
-   ---------------------------------------------------------------
-   Formulário de feedback dos usuários. Como o app não tem backend
-   próprio, o envio usa o FormSubmit (serviço gratuito que recebe
-   submissões de formulários estáticos e encaminha por e-mail) — a
-   mensagem vai direto para o e-mail configurado abaixo, sem passar
-   por nenhum armazenamento local.
-   =================================================================== */
+  FEEDBACK.JS
+  ---------------------------------------------------------------
+  Formulário de feedback dos usuários. Como o app não tem backend
+  próprio, o envio usa o FormSubmit (serviço gratuito que recebe
+  submissões de formulários estáticos e encaminha por e-mail) — a
+  mensagem vai direto para o e-mail configurado abaixo, sem passar
+  por nenhum armazenamento local.
+  =================================================================== */
 
 window.App = window.App || {};
 

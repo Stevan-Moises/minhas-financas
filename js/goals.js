@@ -1,33 +1,10 @@
 /* ===================================================================
-   METAS.JS
-   ---------------------------------------------------------------
-   Sistema de metas financeiras. Cada meta tem um TIPO que define o
-   que ela mede.
-
-   Tipos de meta:
-   - gasto_maximo: quanto você pode gastar, no máximo, no período
-     (opcionalmente numa categoria específica). Calculado automaticamente
-     somando as transações de gasto do período — é um "monitor" do total.
-   - receita_minima: quanto você quer receber, no mínimo, no período
-     (opcionalmente numa categoria específica). Também automático.
-   - investimento_minimo e acumulado: NÃO são automáticos. Como o
-     dinheiro em caixa não "pertence" a nenhuma meta por padrão, essas
-     duas metas só contam o que o usuário vincular explicitamente: ao
-     registrar uma transação de investimento, é possível escolher a
-     qual meta aquele valor se refere. Isso evita que duas metas
-     diferentes (ex: "Reserva de emergência" e "Viagem") contem o
-     mesmo dinheiro só porque ele está "sobrando" no saldo.
-
-   Metas mensais (gasto_maximo, receita_minima, investimento_minimo)
-   podem ser:
-   - fixas a um mês (mesReferencia) — úteis para corrigir/planejar um
-     mês específico; ou
-   - recorrentes (recorrente=true) — sempre avaliadas contra o mês
-     que estiver em edição no momento (estado.mesAtual).
-
-   Objetivo acumulado não tem mês nem categoria: soma todas as
-   transações de investimento vinculadas a ele, em qualquer mês.
-   =================================================================== */
+  METAS.JS
+  ---------------------------------------------------------------
+  Sistema de metas financeiras. Cada meta tem um TIPO que define o
+  que ela mede.
+  
+  =================================================================== */
 
 window.App = window.App || {};
 

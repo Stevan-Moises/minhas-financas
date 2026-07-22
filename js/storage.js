@@ -1,11 +1,11 @@
 /* ===================================================================
-   ARMAZENAMENTO.JS
-   ---------------------------------------------------------------
-   Responsável por toda a comunicação com o localStorage. Como o app
-   não tem um banco de dados de verdade, este módulo É o "banco de
-   dados": guarda o estado inteiro em memória (App.Armazenamento.estado)
-   e sincroniza com o localStorage a cada mudança.
-   =================================================================== */
+  ARMAZENAMENTO.JS
+  ---------------------------------------------------------------
+  Responsável por toda a comunicação com o localStorage. Como o app
+  não tem um banco de dados de verdade, este módulo É o "banco de
+  dados": guarda o estado inteiro em memória (App.Armazenamento.estado)
+  e sincroniza com o localStorage a cada mudança.
+  =================================================================== */
 
 window.App = window.App || {};
 

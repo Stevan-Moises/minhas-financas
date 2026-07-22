@@ -1,9 +1,9 @@
 /* ===================================================================
-   NOTIFICACOES.JS
-   ---------------------------------------------------------------
-   Pequenas mensagens temporárias (toasts) que aparecem no canto da
-   tela para confirmar que uma ação deu certo, sem precisar de modal.
-   =================================================================== */
+  NOTIFICACOES.JS
+  ---------------------------------------------------------------
+  Pequenas mensagens temporárias (toasts) que aparecem no canto da
+  tela para confirmar que uma ação deu certo, sem precisar de modal.
+  =================================================================== */
 
 window.App = window.App || {};
 

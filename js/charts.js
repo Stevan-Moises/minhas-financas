@@ -1,12 +1,12 @@
 /* ===================================================================
-   GRAFICOS.JS
-   ---------------------------------------------------------------
-   Desenha os dois gráficos do app usando a biblioteca Chart.js:
-   1) Distribuição do mês (rosca): recebido x investido x gasto
-   2) Evolução mensal (linha): comparação entre os meses do histórico
-   Este módulo só desenha o que recebe pronto — quem calcula os
-   totais é o módulo de transações.
-   =================================================================== */
+  GRAFICOS.JS
+  ---------------------------------------------------------------
+  Desenha os dois gráficos do app usando a biblioteca Chart.js:
+  1) Distribuição do mês (rosca): recebido x investido x gasto
+  2) Evolução mensal (linha): comparação entre os meses do histórico
+  Este módulo só desenha o que recebe pronto — quem calcula os
+  totais é o módulo de transações.
+  =================================================================== */
 
 window.App = window.App || {};
 

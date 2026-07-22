@@ -1,10 +1,10 @@
 /* ===================================================================
-   TRANSACOES.JS
-   ---------------------------------------------------------------
-   O coração do app: cadastrar, editar e excluir transações, calcular
-   totais, fechar e reabrir meses, e renderizar tudo isso na tela
-   (resumo, tabela, histórico e gráficos).
-   =================================================================== */
+  TRANSACOES.JS
+  ---------------------------------------------------------------
+  O coração do app: cadastrar, editar e excluir transações, calcular
+  totais, fechar e reabrir meses, e renderizar tudo isso na tela
+  (resumo, tabela, histórico e gráficos).
+  =================================================================== */
 
 window.App = window.App || {};
 

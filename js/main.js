@@ -1,13 +1,13 @@
 /* ===================================================================
-   PRINCIPAL.JS
-   ---------------------------------------------------------------
-   Ponto de entrada do aplicativo. Carrega os dados salvos, aplica o
-   tema, liga o menu lateral (com um "roteador" simples baseado no
-   hash da URL, ex: #metas) e inicializa os outros módulos na ordem
-   certa. Também é aqui que mora App.Principal.renderizarTudo(), o
-   ponto único que redesenha a tela inteira depois de qualquer mudança
-   nos dados (usado por transações, metas e backup).
-   =================================================================== */
+  PRINCIPAL.JS
+  ---------------------------------------------------------------
+  Ponto de entrada do aplicativo. Carrega os dados salvos, aplica o
+  tema, liga o menu lateral (com um "roteador" simples baseado no
+  hash da URL, ex: #metas) e inicializa os outros módulos na ordem
+  certa. Também é aqui que mora App.Principal.renderizarTudo(), o
+  ponto único que redesenha a tela inteira depois de qualquer mudança
+  nos dados (usado por transações, metas e backup).
+  =================================================================== */
 
 window.App = window.App || {};
 

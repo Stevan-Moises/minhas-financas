@@ -1,10 +1,10 @@
 /* ===================================================================
-   UTILITARIOS.JS
-   ---------------------------------------------------------------
-   Funções pequenas e reaproveitáveis, sem estado próprio, usadas
-   pelos outros módulos do app. Tudo fica pendurado em "window.App"
-   para não sujar o escopo global com várias variáveis soltas.
-   =================================================================== */
+  UTILITARIOS.JS
+  ---------------------------------------------------------------
+  Funções pequenas e reaproveitáveis, sem estado próprio, usadas
+  pelos outros módulos do app. Tudo fica pendurado em "window.App"
+  para não sujar o escopo global com várias variáveis soltas.
+  =================================================================== */
 
 // Cria o objeto global do aplicativo, caso ainda não exista
 window.App = window.App || {};

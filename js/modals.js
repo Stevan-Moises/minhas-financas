@@ -1,11 +1,11 @@
 /* ===================================================================
-   MODAIS.JS
-   ---------------------------------------------------------------
-   Sistema genérico de modais: abrir, fechar, prender o foco dentro
-   do modal (acessibilidade) e bloquear o restante da página enquanto
-   um modal está aberto. Também expõe App.Modais.confirmar(), usado
-   por todo o app sempre que uma ação precisa de "tem certeza?".
-   =================================================================== */
+  MODAIS.JS
+  ---------------------------------------------------------------
+  Sistema genérico de modais: abrir, fechar, prender o foco dentro
+  do modal (acessibilidade) e bloquear o restante da página enquanto
+  um modal está aberto. Também expõe App.Modais.confirmar(), usado
+  por todo o app sempre que uma ação precisa de "tem certeza?".
+  =================================================================== */
 
 window.App = window.App || {};
 

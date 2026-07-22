@@ -1,11 +1,11 @@
 /* ===================================================================
-   BACKUP.JS
-   ---------------------------------------------------------------
-   Cuida de tudo relacionado a não perder dados: exportar e importar
-   um arquivo JSON com o estado completo, baixar uma planilha Excel
-   com as transações, e lembrar o usuário de fazer backup quando
-   passam 7 dias sem um.
-   =================================================================== */
+  BACKUP.JS
+  ---------------------------------------------------------------
+  Cuida de tudo relacionado a não perder dados: exportar e importar
+  um arquivo JSON com o estado completo, baixar uma planilha Excel
+  com as transações, e lembrar o usuário de fazer backup quando
+  passam 7 dias sem um.
+  =================================================================== */
 
 window.App = window.App || {};
 
