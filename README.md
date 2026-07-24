@@ -137,31 +137,6 @@ O visual é inspirado em livro-caixa / talão financeiro:
 
 - **Tema escuro em cinza neutro** (grafite `#19191B`, sem tingimento verde ou azul), com as mesmas cores funcionais em tons mais vivos para manter o contraste.
 
-## ▶️ Como rodar o projeto
-
-Não é preciso instalar nada: o app é 100% estático.
-
-**Opção 1 — abrir direto:**
-Baixe (ou clone) a pasta e dê duplo clique no `index.html`. Ele abre em qualquer navegador moderno (Chrome, Firefox, Edge, Safari).
-
-**Opção 2 — servidor local** (evita eventuais bloqueios de segurança do navegador para arquivos abertos como `file://`):
-
-```bash
-# dentro da pasta do projeto
-python3 -m http.server 8080
-# depois acesse http://localhost:8080
-```
-
-**Publicando o site**, já que ele não tem backend, qualquer serviço de hospedagem estática funciona sem configuração extra — por exemplo [GitHub Pages](https://pages.github.com/), [Vercel](https://vercel.com/) ou [Netlify](https://www.netlify.com/): basta apontar para a raiz do projeto.
-
-## 📬 Configurar o Feedback
-
-A página de Feedback usa o [FormSubmit](https://formsubmit.co/) para encaminhar as mensagens por e-mail sem precisar de backend. O e-mail de destino fica na constante `EMAIL_DESTINO_FEEDBACK`, no topo de `js/feedback.js`. Para ativar o envio:
-
-1. Publique o site e envie um feedback de teste pela própria página.
-2. O FormSubmit manda um e-mail de **confirmação** para o endereço configurado na primeira vez — é só clicar no link de ativação dentro dele. A partir daí, todo feedback novo cai direto na caixa de entrada.
-
-Se o envio online falhar por qualquer motivo (sem internet, e-mail ainda não confirmado, etc.), o formulário mostra uma mensagem de erro e deixa a pessoa tentar de novo — nada fica salvo no navegador nem é enviado por outro canal.
 
 ## 🔍 SEO
 
