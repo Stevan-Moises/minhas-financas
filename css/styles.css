@@ -1,13 +1,3 @@
-/* ===================================================================
-   MINHASFINANÇAS — FOLHA DE ESTILOS
-   ---------------------------------------------------------------
-   Sistema de design inspirado em livro-caixa/talão financeiro:
-   números sempre em fonte monoespaçada alinhada (como um extrato),
-   linhas de registro com régua horizontal, e "carimbos" indicando
-   o status de cada mês (aberto/fechado). Layout em menu lateral,
-   como um painel/dashboard: cada seção é a sua própria página.
-   =================================================================== */
-
 /* ===================== VARIÁVEIS DE TEMA (TOKENS) ===================== */
 :root {
   /* Cores de fundo e superfície (tema claro) */
@@ -51,7 +41,7 @@
 }
 
 /* Tema escuro: cinza neutro (grafite), sem tingimento verde — ativado via
-   data-tema="escuro" na tag <html> */
+  data-tema="escuro" na tag <html> */
 [data-tema="escuro"] {
   --cor-fundo: #19191B;
   --cor-fundo-alt: #222225;
