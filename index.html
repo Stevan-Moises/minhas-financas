@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <!-- ===================== CONFIGURAÇÕES BÁSICAS ===================== -->
   <meta charset="UTF-8">
@@ -8,8 +9,10 @@
 
   <!-- ===================== SEO: TÍTULO E DESCRIÇÃO ===================== -->
   <title>MinhasFinanças — Controle Financeiro Pessoal com Metas, Gráficos e Backup</title>
-  <meta name="description" content="Organize suas finanças pessoais de graça: registre o que você recebeu, investiu e gastou, crie metas financeiras, acompanhe percentuais e gráficos mês a mês, feche seus meses como um livro-caixa e exporte seus dados quando quiser.">
-  <meta name="keywords" content="controle financeiro, finanças pessoais, planilha financeira, app de finanças, metas financeiras, gráfico de gastos, percentual de gastos, fechamento mensal, backup de dados">
+  <meta name="description"
+    content="Organize suas finanças pessoais de graça: registre o que você recebeu, investiu e gastou, crie metas financeiras, acompanhe percentuais e gráficos mês a mês, feche seus meses como um livro-caixa e exporte seus dados quando quiser.">
+  <meta name="keywords"
+    content="controle financeiro, finanças pessoais, planilha financeira, app de finanças, metas financeiras, gráfico de gastos, percentual de gastos, fechamento mensal, backup de dados">
   <meta name="author" content="MinhasFinanças">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://minhasfinancas.app/">
@@ -17,11 +20,13 @@
   <!-- ===================== SEO: OPEN GRAPH (COMPARTILHAMENTO) ===================== -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="MinhasFinanças — Controle Financeiro Pessoal">
-  <meta property="og:description" content="Registre receitas, investimentos e gastos, crie metas, acompanhe percentuais e gráficos mês a mês, e mantenha seus dados sempre em backup.">
+  <meta property="og:description"
+    content="Registre receitas, investimentos e gastos, crie metas, acompanhe percentuais e gráficos mês a mês, e mantenha seus dados sempre em backup.">
   <meta property="og:locale" content="pt_BR">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="MinhasFinanças — Controle Financeiro Pessoal">
-  <meta name="twitter:description" content="Registre receitas, investimentos e gastos, crie metas, acompanhe percentuais e gráficos mês a mês, e mantenha seus dados sempre em backup.">
+  <meta name="twitter:description"
+    content="Registre receitas, investimentos e gastos, crie metas, acompanhe percentuais e gráficos mês a mês, e mantenha seus dados sempre em backup.">
 
   <!-- ===================== ÍCONE DO SITE ===================== -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -29,7 +34,9 @@
   <!-- ===================== FONTES ===================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
 
   <!-- ===================== FOLHA DE ESTILOS ===================== -->
   <link rel="stylesheet" href="css/styles.css">
@@ -52,6 +59,7 @@
   }
   </script>
 </head>
+
 <body>
 
   <!-- Link de pular para o conteúdo, ajuda quem navega pelo teclado -->
@@ -63,8 +71,9 @@
     <aside class="barra-lateral" id="barra-lateral">
       <a class="marca-app" href="#resumo" aria-label="MinhasFinanças, ir para o Resumo">
         <svg class="marca-app__icone" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-          <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
-          <path d="M10 20 L14 14 L18 17 L22 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M10 20 L14 14 L18 17 L22 10" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" />
         </svg>
         <span class="marca-app__texto">Minhas<strong>Finanças</strong></span>
       </a>
@@ -73,49 +82,78 @@
         <ul class="lista-navegacao-lateral">
           <li>
             <a href="#resumo" class="link-navegacao-lateral" data-pagina-link="resumo">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              </svg>
               <span>Resumo</span>
             </a>
           </li>
           <li>
             <a href="#metas" class="link-navegacao-lateral" data-pagina-link="metas">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 21V4"/><path d="M5 5h13l-2.5 4L18 13H5"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 21V4" />
+                <path d="M5 5h13l-2.5 4L18 13H5" />
+              </svg>
               <span>Metas</span>
             </a>
           </li>
           <li>
             <a href="#percentuais" class="link-navegacao-lateral" data-pagina-link="percentuais">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="19" y1="5" x2="5" y2="19"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <line x1="19" y1="5" x2="5" y2="19" />
+                <circle cx="7.5" cy="7.5" r="2.5" />
+                <circle cx="16.5" cy="16.5" r="2.5" />
+              </svg>
               <span>Percentuais</span>
             </a>
           </li>
           <li>
             <a href="#graficos" class="link-navegacao-lateral" data-pagina-link="graficos">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="5" y1="20" x2="5" y2="11"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="19" y1="20" x2="19" y2="14"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <line x1="5" y1="20" x2="5" y2="11" />
+                <line x1="12" y1="20" x2="12" y2="4" />
+                <line x1="19" y1="20" x2="19" y2="14" />
+              </svg>
               <span>Gráficos</span>
             </a>
           </li>
           <li>
             <a href="#transacoes" class="link-navegacao-lateral" data-pagina-link="transacoes">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 7h12l-3.5-3.5"/><path d="M17 17H5l3.5 3.5"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M7 7h12l-3.5-3.5" />
+                <path d="M17 17H5l3.5 3.5" />
+              </svg>
               <span>Transações</span>
             </a>
           </li>
           <li>
             <a href="#historico" class="link-navegacao-lateral" data-pagina-link="historico">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3.5 2" />
+              </svg>
               <span>Histórico</span>
             </a>
           </li>
           <li>
             <a href="#backup" class="link-navegacao-lateral" data-pagina-link="backup">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 18a4.2 4.2 0 0 1-1-8.27A5.2 5.2 0 0 1 16 8h.6A4.4 4.4 0 0 1 17 16.8"/><path d="M12 11v7"/><path d="M9.3 15.7 12 18.4l2.7-2.7"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M7 18a4.2 4.2 0 0 1-1-8.27A5.2 5.2 0 0 1 16 8h.6A4.4 4.4 0 0 1 17 16.8" />
+                <path d="M12 11v7" />
+                <path d="M9.3 15.7 12 18.4l2.7-2.7" />
+              </svg>
               <span>Backup</span>
             </a>
           </li>
           <li>
             <a href="#feedback" class="link-navegacao-lateral" data-pagina-link="feedback">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 11.5a8.3 8.3 0 0 1-8.5 8.3 8.4 8.4 0 0 1-3.8-.9L3.5 20l1.1-4.7a8.4 8.4 0 0 1-.9-3.8 8.3 8.3 0 0 1 8.5-8.3 8.3 8.3 0 0 1 8.3 8.3Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path
+                  d="M20.5 11.5a8.3 8.3 0 0 1-8.5 8.3 8.4 8.4 0 0 1-3.8-.9L3.5 20l1.1-4.7a8.4 8.4 0 0 1-.9-3.8 8.3 8.3 0 0 1 8.5-8.3 8.3 8.3 0 0 1 8.3 8.3Z" />
+              </svg>
               <span>Feedback</span>
             </a>
           </li>
@@ -123,18 +161,24 @@
       </nav>
 
       <div class="barra-lateral__rodape">
-        <button type="button" class="botao-alternar-tema" id="botao-alternar-tema" aria-label="Alternar entre tema claro e escuro" aria-pressed="false">
+        <button type="button" class="botao-alternar-tema" id="botao-alternar-tema"
+          aria-label="Alternar entre tema claro e escuro" aria-pressed="false">
           <svg class="icone-tema icone-tema--sol" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
             <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/>
-              <line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
-              <line x1="4.5" y1="4.5" x2="6.6" y2="6.6"/><line x1="17.4" y1="17.4" x2="19.5" y2="19.5"/>
-              <line x1="4.5" y1="19.5" x2="6.6" y2="17.4"/><line x1="17.4" y1="6.6" x2="19.5" y2="4.5"/>
+              <line x1="12" y1="2" x2="12" y2="5" />
+              <line x1="12" y1="19" x2="12" y2="22" />
+              <line x1="2" y1="12" x2="5" y2="12" />
+              <line x1="19" y1="12" x2="22" y2="12" />
+              <line x1="4.5" y1="4.5" x2="6.6" y2="6.6" />
+              <line x1="17.4" y1="17.4" x2="19.5" y2="19.5" />
+              <line x1="4.5" y1="19.5" x2="6.6" y2="17.4" />
+              <line x1="17.4" y1="6.6" x2="19.5" y2="4.5" />
             </g>
           </svg>
           <svg class="icone-tema icone-tema--lua" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linejoin="round" />
           </svg>
           <span>Alternar tema</span>
         </button>
@@ -148,7 +192,8 @@
 
       <!-- ===================== BARRA SUPERIOR (SÓ O ESSENCIAL) ===================== -->
       <header class="cabecalho-topo">
-        <button type="button" class="botao-menu-mobile" id="botao-menu-mobile" aria-expanded="false" aria-controls="barra-lateral" aria-label="Abrir menu de navegação">
+        <button type="button" class="botao-menu-mobile" id="botao-menu-mobile" aria-expanded="false"
+          aria-controls="barra-lateral" aria-label="Abrir menu de navegação">
           <span class="icone-hamburguer" aria-hidden="true"></span>
         </button>
         <h1 id="titulo-pagina-atual">Resumo</h1>
@@ -195,7 +240,9 @@
             <h2 id="titulo-secao-metas">Metas financeiras</h2>
             <button type="button" id="botao-nova-meta" class="botao botao--primario botao--pequeno">+ Nova meta</button>
           </div>
-          <p class="texto-informativo">Crie um limite de gasto, uma meta de investimento ou de receita — para um mês específico ou recorrente todo mês, com ou sem uma categoria específica — ou um objetivo acumulado sem prazo fixo.</p>
+          <p class="texto-informativo">Crie um limite de gasto, uma meta de investimento ou de receita — para um mês
+            específico ou recorrente todo mês, com ou sem uma categoria específica — ou um objetivo acumulado sem prazo
+            fixo.</p>
 
           <div id="estado-vazio-metas" class="estado-vazio" hidden>
             <p><strong>Nenhuma meta criada ainda.</strong></p>
@@ -210,7 +257,8 @@
         <!-- ===================== PÁGINA: PERCENTUAIS ===================== -->
         <section class="pagina" data-pagina="percentuais" hidden aria-labelledby="titulo-secao-percentuais">
           <h2 id="titulo-secao-percentuais">Como seu dinheiro se divide</h2>
-          <p class="texto-informativo">Percentual de cada tipo de lançamento em relação ao total recebido no mês em edição.</p>
+          <p class="texto-informativo">Percentual de cada tipo de lançamento em relação ao total recebido no mês em
+            edição.</p>
 
           <div id="estado-vazio-percentuais" class="estado-vazio" hidden>
             <p><strong>Nenhuma receita registrada neste mês ainda.</strong></p>
@@ -236,15 +284,22 @@
               </article>
             </div>
 
-            <div class="barra-percentual-segmentada" id="barra-percentual-segmentada" role="img" aria-label="Distribuição percentual do mês">
+            <div class="barra-percentual-segmentada" id="barra-percentual-segmentada" role="img"
+              aria-label="Distribuição percentual do mês">
               <div class="segmento-percentual segmento-percentual--investido" id="segmento-investido"></div>
               <div class="segmento-percentual segmento-percentual--gasto" id="segmento-gasto"></div>
               <div class="segmento-percentual segmento-percentual--saldo" id="segmento-saldo"></div>
             </div>
             <div class="legenda-percentual">
-              <span class="legenda-percentual__item"><span class="legenda-percentual__ponto legenda-percentual__ponto--investido" aria-hidden="true"></span>Investido</span>
-              <span class="legenda-percentual__item"><span class="legenda-percentual__ponto legenda-percentual__ponto--gasto" aria-hidden="true"></span>Gasto</span>
-              <span class="legenda-percentual__item"><span class="legenda-percentual__ponto legenda-percentual__ponto--saldo" aria-hidden="true"></span>Saldo</span>
+              <span class="legenda-percentual__item"><span
+                  class="legenda-percentual__ponto legenda-percentual__ponto--investido"
+                  aria-hidden="true"></span>Investido</span>
+              <span class="legenda-percentual__item"><span
+                  class="legenda-percentual__ponto legenda-percentual__ponto--gasto"
+                  aria-hidden="true"></span>Gasto</span>
+              <span class="legenda-percentual__item"><span
+                  class="legenda-percentual__ponto legenda-percentual__ponto--saldo"
+                  aria-hidden="true"></span>Saldo</span>
             </div>
 
             <div class="grade-percentuais-categorias">
@@ -266,27 +321,36 @@
           <div class="grade-graficos">
             <div class="cartao-grafico">
               <h3>Distribuição do mês</h3>
-              <p class="texto-informativo">Como o dinheiro do mês em edição se divide entre recebido, investido e gasto.</p>
+              <p class="texto-informativo">Como o dinheiro do mês em edição se divide entre recebido, investido e gasto.
+              </p>
               <div class="area-canvas">
-                <canvas id="grafico-distribuicao-mes" role="img" aria-label="Gráfico de rosca com a distribuição entre recebido, investido e gasto no mês atual"></canvas>
+                <canvas id="grafico-distribuicao-mes" role="img"
+                  aria-label="Gráfico de rosca com a distribuição entre recebido, investido e gasto no mês atual"></canvas>
               </div>
-              <p class="texto-informativo estado-vazio-grafico" id="estado-vazio-grafico-distribuicao" hidden>Sem dados neste mês ainda.</p>
+              <p class="texto-informativo estado-vazio-grafico" id="estado-vazio-grafico-distribuicao" hidden>Sem dados
+                neste mês ainda.</p>
             </div>
             <div class="cartao-grafico">
               <h3>Evolução mensal</h3>
-              <p class="texto-informativo">Barras mostram recebido, investido e gasto de cada mês; a linha mostra a tendência do saldo.</p>
+              <p class="texto-informativo">Barras mostram recebido, investido e gasto de cada mês; a linha mostra a
+                tendência do saldo.</p>
               <div class="area-canvas">
-                <canvas id="grafico-evolucao-mensal" role="img" aria-label="Gráfico combinado de barras e linha com a evolução de recebido, investido, gasto e saldo ao longo dos meses"></canvas>
+                <canvas id="grafico-evolucao-mensal" role="img"
+                  aria-label="Gráfico combinado de barras e linha com a evolução de recebido, investido, gasto e saldo ao longo dos meses"></canvas>
               </div>
-              <p class="texto-informativo estado-vazio-grafico" id="estado-vazio-grafico-evolucao" hidden>Feche ao menos um mês para ver a evolução.</p>
+              <p class="texto-informativo estado-vazio-grafico" id="estado-vazio-grafico-evolucao" hidden>Feche ao menos
+                um mês para ver a evolução.</p>
             </div>
             <div class="cartao-grafico cartao-grafico--largo">
               <h3>Evolução anual</h3>
-              <p class="texto-informativo">O mesmo comparativo de barras e saldo, mas somando os meses de cada ano — ideal para ver a evolução de um ano para o outro.</p>
+              <p class="texto-informativo">O mesmo comparativo de barras e saldo, mas somando os meses de cada ano —
+                ideal para ver a evolução de um ano para o outro.</p>
               <div class="area-canvas">
-                <canvas id="grafico-evolucao-anual" role="img" aria-label="Gráfico combinado de barras e linha com a evolução de recebido, investido, gasto e saldo ao longo dos anos"></canvas>
+                <canvas id="grafico-evolucao-anual" role="img"
+                  aria-label="Gráfico combinado de barras e linha com a evolução de recebido, investido, gasto e saldo ao longo dos anos"></canvas>
               </div>
-              <p class="texto-informativo estado-vazio-grafico" id="estado-vazio-grafico-evolucao-anual" hidden>Registre dados em pelo menos dois anos diferentes para ver a evolução anual.</p>
+              <p class="texto-informativo estado-vazio-grafico" id="estado-vazio-grafico-evolucao-anual" hidden>Registre
+                dados em pelo menos dois anos diferentes para ver a evolução anual.</p>
             </div>
           </div>
         </section>
@@ -295,7 +359,8 @@
         <section class="pagina" data-pagina="transacoes" hidden aria-labelledby="titulo-secao-transacoes">
           <div class="cabecalho-pagina">
             <h2 id="titulo-secao-transacoes">Transações do mês</h2>
-            <button type="button" id="botao-nova-transacao-secundario" class="botao botao--primario botao--pequeno">+ Nova transação</button>
+            <button type="button" id="botao-nova-transacao-secundario" class="botao botao--primario botao--pequeno">+
+              Nova transação</button>
           </div>
 
           <div class="filtro-transacoes" role="group" aria-label="Filtrar transações por tipo">
@@ -307,7 +372,8 @@
 
           <div id="estado-vazio-transacoes" class="estado-vazio" hidden>
             <p><strong>Nenhuma transação neste mês ainda.</strong></p>
-            <p class="texto-informativo">Registre sua primeira transação para começar a construir seu histórico financeiro.</p>
+            <p class="texto-informativo">Registre sua primeira transação para começar a construir seu histórico
+              financeiro.</p>
           </div>
 
           <table class="tabela-registro" id="tabela-transacoes">
@@ -331,10 +397,12 @@
         <!-- ===================== PÁGINA: HISTÓRICO ===================== -->
         <section class="pagina" data-pagina="historico" hidden aria-labelledby="titulo-secao-historico">
           <h2 id="titulo-secao-historico">Histórico</h2>
-          <p class="texto-informativo">Meses fechados ficam guardados aqui, como páginas já carimbadas de um talão — veja também o resultado somado de cada ano.</p>
+          <p class="texto-informativo">Meses fechados ficam guardados aqui, como páginas já carimbadas de um talão —
+            veja também o resultado somado de cada ano.</p>
 
           <div class="filtro-transacoes" role="group" aria-label="Ver histórico por mês ou por ano">
-            <button type="button" class="chip-filtro chip-filtro--ativo" data-visualizacao-historico="meses">Por mês</button>
+            <button type="button" class="chip-filtro chip-filtro--ativo" data-visualizacao-historico="meses">Por
+              mês</button>
             <button type="button" class="chip-filtro" data-visualizacao-historico="anos">Por ano</button>
           </div>
 
@@ -362,7 +430,8 @@
         <!-- ===================== PÁGINA: BACKUP ===================== -->
         <section class="pagina" data-pagina="backup" hidden aria-labelledby="titulo-secao-backup">
           <h2 id="titulo-secao-backup">Backup dos dados</h2>
-          <p class="texto-informativo">Este aplicativo guarda tudo somente neste navegador, no localStorage. Se você limpar os dados do navegador ou trocar de aparelho, perde tudo — por isso faça backups regulares.</p>
+          <p class="texto-informativo">Este aplicativo guarda tudo somente neste navegador, no localStorage. Se você
+            limpar os dados do navegador ou trocar de aparelho, perde tudo — por isso faça backups regulares.</p>
 
           <div class="indicador-backup" id="indicador-backup">
             <span class="indicador-backup__ponto" id="ponto-status-backup" aria-hidden="true"></span>
@@ -370,19 +439,24 @@
           </div>
 
           <div class="grade-acoes-backup">
-            <button type="button" id="botao-exportar-backup" class="botao botao--primario">Exportar backup (JSON)</button>
+            <button type="button" id="botao-exportar-backup" class="botao botao--primario">Exportar backup
+              (JSON)</button>
 
-            <button type="button" id="botao-importar-backup" class="botao botao--secundario">Importar backup (JSON)</button>
-            <input type="file" id="entrada-arquivo-backup" accept="application/json,.json" class="oculto-visualmente" aria-hidden="true" tabindex="-1">
+            <button type="button" id="botao-importar-backup" class="botao botao--secundario">Importar backup
+              (JSON)</button>
+            <input type="file" id="entrada-arquivo-backup" accept="application/json,.json" class="oculto-visualmente"
+              aria-hidden="true" tabindex="-1">
 
-            <button type="button" id="botao-baixar-planilha" class="botao botao--secundario">Baixar planilha (Excel)</button>
+            <button type="button" id="botao-baixar-planilha" class="botao botao--secundario">Baixar planilha
+              (Excel)</button>
           </div>
         </section>
 
         <!-- ===================== PÁGINA: FEEDBACK ===================== -->
         <section class="pagina" data-pagina="feedback" hidden aria-labelledby="titulo-secao-feedback">
           <h2 id="titulo-secao-feedback">Feedback</h2>
-          <p class="texto-informativo">Conte o que você achou do MinhasFinanças, sugira melhorias ou compartilhe uma ideia nova — sua mensagem vai direto para quem construiu o app.</p>
+          <p class="texto-informativo">Conte o que você achou do MinhasFinanças, sugira melhorias ou compartilhe uma
+            ideia nova — sua mensagem vai direto para quem construiu o app.</p>
 
           <div class="cartao-feedback">
             <form id="formulario-feedback" novalidate>
@@ -391,27 +465,50 @@
                 <span class="texto-elevado" id="rotulo-categoria-feedback">O que você quer compartilhar?</span>
                 <div class="grade-categorias-feedback" role="group" aria-labelledby="rotulo-categoria-feedback">
 
-                  <input type="radio" name="categoria-feedback" id="categoria-feedback-elogio" value="elogio" class="oculto-visualmente entrada-feedback">
-                  <label for="categoria-feedback-elogio" class="chip-categoria-feedback chip-categoria-feedback--elogio">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-1 9v11h7.3a2 2 0 0 0 2-1.7l1.4-9a2 2 0 0 0-2-2.3H14Z"/><path d="M7 22H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3v11Z"/></svg>
+                  <input type="radio" name="categoria-feedback" id="categoria-feedback-elogio" value="elogio"
+                    class="oculto-visualmente entrada-feedback">
+                  <label for="categoria-feedback-elogio"
+                    class="chip-categoria-feedback chip-categoria-feedback--elogio">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M14 9V5a3 3 0 0 0-3-3l-1 9v11h7.3a2 2 0 0 0 2-1.7l1.4-9a2 2 0 0 0-2-2.3H14Z" />
+                      <path d="M7 22H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3v11Z" />
+                    </svg>
                     <span>Elogio</span>
                   </label>
 
-                  <input type="radio" name="categoria-feedback" id="categoria-feedback-ideia" value="ideia" class="oculto-visualmente entrada-feedback">
+                  <input type="radio" name="categoria-feedback" id="categoria-feedback-ideia" value="ideia"
+                    class="oculto-visualmente entrada-feedback">
                   <label for="categoria-feedback-ideia" class="chip-categoria-feedback chip-categoria-feedback--ideia">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a6.5 6.5 0 0 0-4 11.6c.6.5 1 1.3 1 2.1V16h6v-.3c0-.8.4-1.6 1-2.1A6.5 6.5 0 0 0 12 2Z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M9 18h6" />
+                      <path d="M10 22h4" />
+                      <path
+                        d="M12 2a6.5 6.5 0 0 0-4 11.6c.6.5 1 1.3 1 2.1V16h6v-.3c0-.8.4-1.6 1-2.1A6.5 6.5 0 0 0 12 2Z" />
+                    </svg>
                     <span>Ideia</span>
                   </label>
 
-                  <input type="radio" name="categoria-feedback" id="categoria-feedback-sugestao" value="sugestao" class="oculto-visualmente entrada-feedback">
-                  <label for="categoria-feedback-sugestao" class="chip-categoria-feedback chip-categoria-feedback--sugestao">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m14.7 6.3 3 3L8 19H5v-3Z"/><path d="M17.5 3.5a2.1 2.1 0 0 1 3 3l-1.3 1.3-3-3Z"/></svg>
+                  <input type="radio" name="categoria-feedback" id="categoria-feedback-sugestao" value="sugestao"
+                    class="oculto-visualmente entrada-feedback">
+                  <label for="categoria-feedback-sugestao"
+                    class="chip-categoria-feedback chip-categoria-feedback--sugestao">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="m14.7 6.3 3 3L8 19H5v-3Z" />
+                      <path d="M17.5 3.5a2.1 2.1 0 0 1 3 3l-1.3 1.3-3-3Z" />
+                    </svg>
                     <span>Sugestão</span>
                   </label>
 
-                  <input type="radio" name="categoria-feedback" id="categoria-feedback-problema" value="problema" class="oculto-visualmente entrada-feedback">
-                  <label for="categoria-feedback-problema" class="chip-categoria-feedback chip-categoria-feedback--problema">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 9v4"/><circle cx="12" cy="16.5" r="0.8" fill="currentColor" stroke="none"/><path d="M10.6 3.9 2.4 18a1.5 1.5 0 0 0 1.3 2.2h16.6a1.5 1.5 0 0 0 1.3-2.2L13.4 3.9a1.5 1.5 0 0 0-2.8 0Z"/></svg>
+                  <input type="radio" name="categoria-feedback" id="categoria-feedback-problema" value="problema"
+                    class="oculto-visualmente entrada-feedback">
+                  <label for="categoria-feedback-problema"
+                    class="chip-categoria-feedback chip-categoria-feedback--problema">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M12 9v4" />
+                      <circle cx="12" cy="16.5" r="0.8" fill="currentColor" stroke="none" />
+                      <path
+                        d="M10.6 3.9 2.4 18a1.5 1.5 0 0 0 1.3 2.2h16.6a1.5 1.5 0 0 0 1.3-2.2L13.4 3.9a1.5 1.5 0 0 0-2.8 0Z" />
+                    </svg>
                     <span>Problema</span>
                   </label>
 
@@ -421,25 +518,40 @@
               <div class="campo-formulario">
                 <span class="texto-elevado" id="rotulo-avaliacao-feedback">Como foi sua experiência com o app?</span>
                 <div class="avaliacao-estrelas" role="group" aria-labelledby="rotulo-avaliacao-feedback">
-                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-5" value="5" class="oculto-visualmente entrada-feedback">
+                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-5" value="5"
+                    class="oculto-visualmente entrada-feedback">
                   <label for="avaliacao-feedback-5" class="rotulo-estrela" aria-label="5 de 5 estrelas">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z" />
+                    </svg>
                   </label>
-                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-4" value="4" class="oculto-visualmente entrada-feedback">
+                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-4" value="4"
+                    class="oculto-visualmente entrada-feedback">
                   <label for="avaliacao-feedback-4" class="rotulo-estrela" aria-label="4 de 5 estrelas">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z" />
+                    </svg>
                   </label>
-                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-3" value="3" class="oculto-visualmente entrada-feedback">
+                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-3" value="3"
+                    class="oculto-visualmente entrada-feedback">
                   <label for="avaliacao-feedback-3" class="rotulo-estrela" aria-label="3 de 5 estrelas">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z" />
+                    </svg>
                   </label>
-                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-2" value="2" class="oculto-visualmente entrada-feedback">
+                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-2" value="2"
+                    class="oculto-visualmente entrada-feedback">
                   <label for="avaliacao-feedback-2" class="rotulo-estrela" aria-label="2 de 5 estrelas">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z" />
+                    </svg>
                   </label>
-                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-1" value="1" class="oculto-visualmente entrada-feedback">
+                  <input type="radio" name="avaliacao-feedback" id="avaliacao-feedback-1" value="1"
+                    class="oculto-visualmente entrada-feedback">
                   <label for="avaliacao-feedback-1" class="rotulo-estrela" aria-label="1 de 5 estrelas">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2.5 15 9l7 .9-5.2 4.8L18.2 21 12 17.4 5.8 21 7.2 14.7 2 9.9 9 9Z" />
+                    </svg>
                   </label>
                 </div>
               </div>
@@ -457,23 +569,28 @@
 
               <div class="campo-formulario">
                 <label for="campo-mensagem-feedback">Mensagem</label>
-                <textarea id="campo-mensagem-feedback" maxlength="600" rows="5" required placeholder="Conte com detalhes o que você achou, o que poderia melhorar, ou uma ideia que você gostaria de ver por aqui..."></textarea>
+                <textarea id="campo-mensagem-feedback" maxlength="600" rows="5" required
+                  placeholder="Conte com detalhes o que você achou, o que poderia melhorar, ou uma ideia que você gostaria de ver por aqui..."></textarea>
                 <p class="contador-caracteres" id="contador-caracteres-feedback">0 / 600</p>
               </div>
 
               <p class="mensagem-erro-formulario" id="mensagem-erro-formulario-feedback" hidden></p>
 
-              <button type="submit" class="botao botao--primario botao--largo" id="botao-enviar-feedback">Enviar feedback</button>
+              <button type="submit" class="botao botao--primario botao--largo" id="botao-enviar-feedback">Enviar
+                feedback</button>
             </form>
 
             <div class="estado-sucesso-feedback" id="estado-sucesso-feedback" hidden>
-              <svg class="icone-sucesso-feedback" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <circle cx="12" cy="12" r="9"/>
-                <path d="m8.5 12.5 2.5 2.5 5-5" stroke-linecap="round" stroke-linejoin="round"/>
+              <svg class="icone-sucesso-feedback" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="m8.5 12.5 2.5 2.5 5-5" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
               <h3>Obrigado pelo feedback!</h3>
-              <p class="texto-informativo">Sua mensagem foi enviada com sucesso. Ela é muito importante para melhorar o app.</p>
-              <button type="button" class="botao botao--secundario" id="botao-novo-feedback">Enviar outro feedback</button>
+              <p class="texto-informativo">Sua mensagem foi enviada com sucesso. Ela é muito importante para melhorar o
+                app.</p>
+              <button type="button" class="botao botao--secundario" id="botao-novo-feedback">Enviar outro
+                feedback</button>
             </div>
           </div>
         </section>
@@ -489,14 +606,19 @@
             <div class="rodape-coluna rodape-coluna--marca">
               <a class="marca-app" href="#resumo" aria-label="MinhasFinanças, ir para o Resumo">
                 <svg class="marca-app__icone" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-                  <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
-                  <path d="M10 20 L14 14 L18 17 L22 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M10 20 L14 14 L18 17 L22 10" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
                 <span class="marca-app__texto">Minhas<strong>Finanças</strong></span>
               </a>
-              <p class="rodape-descricao">Controle financeiro pessoal simples e direto no navegador: registre receitas, investimentos e gastos, acompanhe metas e gráficos mês a mês — sem depender de nenhum servidor.</p>
+              <p class="rodape-descricao">Controle financeiro pessoal simples e direto no navegador: registre receitas,
+                investimentos e gastos, acompanhe metas e gráficos mês a mês — sem depender de nenhum servidor.</p>
               <p class="rodape-privacidade">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="4" y="10" width="16" height="10" rx="2" />
+                  <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+                </svg>
                 Seus dados financeiros ficam salvos só neste navegador.
               </p>
             </div>
@@ -519,7 +641,8 @@
                 <li><a href="#backup">Backup dos dados</a></li>
                 <li><a href="#feedback">Enviar feedback</a></li>
                 <!-- Troque pelo link real do seu portfólio -->
-                <li><a href="https://portifolio-stevan-moises.vercel.app" target="_blank" rel="noopener noreferrer">Portfólio do desenvolvedor</a></li>
+                <li><a href="https://portifolio-stevan-moises.vercel.app" target="_blank"
+                    rel="noopener noreferrer">Portfólio do desenvolvedor</a></li>
               </ul>
             </div>
 
@@ -528,18 +651,21 @@
           <div class="rodape-linha-divisoria"></div>
 
           <div class="rodape-barra-inferior">
-            <p class="rodape-copyright">&copy; <span id="rodape-ano-atual">2026</span> MinhasFinanças. Todos os direitos reservados.</p>
+            <p class="rodape-copyright">© <span id="rodape-ano-atual">2026</span> MinhasFinanças. Todos os direitos
+              reservados.</p>
             <p class="rodape-assinatura">
               Desenvolvido com muito
-              <svg class="icone-cafe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
-                <path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/>
-                <path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17"/>
-                <path d="M8 3.5c0 .8-1 1-1 2s1 1.2 1 2"/>
-                <path d="M12 3.5c0 .8-1 1-1 2s1 1.2 1 2"/>
+              <svg class="icone-cafe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                aria-hidden="true" focusable="false">
+                <path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" />
+                <path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17" />
+                <path d="M8 3.5c0 .8-1 1-1 2s1 1.2 1 2" />
+                <path d="M12 3.5c0 .8-1 1-1 2s1 1.2 1 2" />
               </svg>
               por
               <!-- Troque pelo link real do seu portfólio -->
-              <a href="https://portifolio-stevan-moises.vercel.app" target="_blank" rel="noopener noreferrer">Stevan Moises</a>
+              <a href="https://portifolio-stevan-moises.vercel.app" target="_blank" rel="noopener noreferrer">Stevan
+                Moises</a>
             </p>
           </div>
 
@@ -551,7 +677,8 @@
 
   <!-- ===================== MODAL: CONFIRMAÇÃO GENÉRICA ===================== -->
   <div class="sobreposicao-modal" id="modal-confirmacao" hidden>
-    <div class="caixa-modal" role="alertdialog" aria-modal="true" aria-labelledby="titulo-modal-confirmacao" aria-describedby="mensagem-modal-confirmacao" tabindex="-1">
+    <div class="caixa-modal" role="alertdialog" aria-modal="true" aria-labelledby="titulo-modal-confirmacao"
+      aria-describedby="mensagem-modal-confirmacao" tabindex="-1">
       <h2 id="titulo-modal-confirmacao">Confirmar ação</h2>
       <p id="mensagem-modal-confirmacao">Tem certeza que deseja continuar?</p>
       <div class="caixa-modal__acoes">
@@ -589,7 +716,8 @@
           <select id="campo-meta-transacao">
             <option value="">Nenhuma meta específica</option>
           </select>
-          <p class="texto-ajuda-campo">Vincular ajuda a meta de investimento ou objetivo acumulado a contar certinho quanto já foi guardado para ela.</p>
+          <p class="texto-ajuda-campo">Vincular ajuda a meta de investimento ou objetivo acumulado a contar certinho
+            quanto já foi guardado para ela.</p>
         </div>
 
         <div class="campo-formulario">
@@ -600,7 +728,8 @@
         <div class="linha-campos">
           <div class="campo-formulario">
             <label for="campo-valor-transacao">Valor (R$)</label>
-            <input type="number" id="campo-valor-transacao" min="0.01" step="0.01" inputmode="decimal" required placeholder="0,00">
+            <input type="number" id="campo-valor-transacao" min="0.01" step="0.01" inputmode="decimal" required
+              placeholder="0,00">
           </div>
           <div class="campo-formulario">
             <label for="campo-data-transacao">Data</label>
@@ -622,7 +751,8 @@
   <div class="sobreposicao-modal" id="modal-fechar-mes" hidden>
     <div class="caixa-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-fechar-mes" tabindex="-1">
       <h2 id="titulo-modal-fechar-mes">Fechar mês</h2>
-      <p class="texto-informativo">Ao fechar, este mês vira um registro permanente no histórico e um novo mês em aberto é criado automaticamente para você continuar lançando transações.</p>
+      <p class="texto-informativo">Ao fechar, este mês vira um registro permanente no histórico e um novo mês em aberto
+        é criado automaticamente para você continuar lançando transações.</p>
 
       <div class="campo-formulario">
         <label for="campo-mes-fechar">Mês a ser fechado</label>
@@ -635,7 +765,8 @@
 
       <div class="caixa-modal__acoes">
         <button type="button" id="botao-cancelar-fechar-mes" class="botao botao--fantasma">Cancelar</button>
-        <button type="button" id="botao-confirmar-fechar-mes" class="botao botao--primario">Confirmar fechamento</button>
+        <button type="button" id="botao-confirmar-fechar-mes" class="botao botao--primario">Confirmar
+          fechamento</button>
       </div>
     </div>
   </div>
@@ -666,7 +797,8 @@
         <div class="linha-campos">
           <div class="campo-formulario">
             <label for="campo-valor-alvo-meta">Valor alvo (R$)</label>
-            <input type="number" id="campo-valor-alvo-meta" min="0.01" step="0.01" inputmode="decimal" required placeholder="0,00">
+            <input type="number" id="campo-valor-alvo-meta" min="0.01" step="0.01" inputmode="decimal" required
+              placeholder="0,00">
           </div>
           <div class="campo-formulario" id="grupo-categoria-meta">
             <label for="campo-categoria-meta">Categoria (opcional)</label>
@@ -676,14 +808,17 @@
           </div>
         </div>
 
-        <p class="texto-ajuda-campo aviso-vinculo-meta" id="aviso-vinculo-meta" hidden>Esta meta não usa categoria: o progresso é somado a partir das transações de investimento que você vincular a ela na hora de registrá-las (o campo aparece no formulário de nova transação).</p>
+        <p class="texto-ajuda-campo aviso-vinculo-meta" id="aviso-vinculo-meta" hidden>Esta meta não usa categoria: o
+          progresso é somado a partir das transações de investimento que você vincular a ela na hora de registrá-las (o
+          campo aparece no formulário de nova transação).</p>
 
         <div class="campo-formulario campo-checkbox" id="grupo-recorrente-meta">
           <label class="rotulo-checkbox" for="campo-recorrente-meta">
             <input type="checkbox" id="campo-recorrente-meta">
             <span>Repetir todo mês (meta recorrente)</span>
           </label>
-          <p class="texto-ajuda-campo">Uma meta recorrente é avaliada automaticamente no mês que estiver em edição no momento — não precisa recriá-la a cada novo mês.</p>
+          <p class="texto-ajuda-campo">Uma meta recorrente é avaliada automaticamente no mês que estiver em edição no
+            momento — não precisa recriá-la a cada novo mês.</p>
         </div>
 
         <div class="campo-formulario" id="grupo-mes-meta">
@@ -703,18 +838,21 @@
 
   <!-- ===================== MODAL BLOQUEANTE: LEMBRETE DE BACKUP ===================== -->
   <div class="sobreposicao-modal sobreposicao-modal--bloqueante" id="modal-lembrete-backup" hidden>
-    <div class="caixa-modal caixa-modal--alerta" role="alertdialog" aria-modal="true" aria-labelledby="titulo-modal-lembrete" aria-describedby="mensagem-modal-lembrete" tabindex="-1">
+    <div class="caixa-modal caixa-modal--alerta" role="alertdialog" aria-modal="true"
+      aria-labelledby="titulo-modal-lembrete" aria-describedby="mensagem-modal-lembrete" tabindex="-1">
       <svg class="icone-alerta" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path d="M12 3 L22 20 L2 20 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-        <line x1="12" y1="9" x2="12" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="12" cy="17" r="1" fill="currentColor"/>
+        <path d="M12 3 L22 20 L2 20 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+        <line x1="12" y1="9" x2="12" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        <circle cx="12" cy="17" r="1" fill="currentColor" />
       </svg>
       <h2 id="titulo-modal-lembrete">Hora de fazer backup</h2>
       <p id="mensagem-modal-lembrete">
         Já se passaram <strong id="dias-sem-backup">7</strong> dias desde o último backup dos seus dados.
-        Como tudo é salvo apenas neste navegador, faça um backup agora para não correr o risco de perder suas transações.
+        Como tudo é salvo apenas neste navegador, faça um backup agora para não correr o risco de perder suas
+        transações.
       </p>
-      <button type="button" id="botao-fazer-backup-agora" class="botao botao--primario botao--largo">Fazer backup agora</button>
+      <button type="button" id="botao-fazer-backup-agora" class="botao botao--primario botao--largo">Fazer backup
+        agora</button>
     </div>
   </div>
 
@@ -738,4 +876,5 @@
   <script src="js/feedback.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
+
 </html>

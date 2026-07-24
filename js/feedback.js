@@ -2,8 +2,7 @@
   FEEDBACK.JS
   ---------------------------------------------------------------
   Formulário de feedback dos usuários. Como o app não tem backend
-  próprio, o envio usa o FormSubmit (serviço gratuito que recebe
-  submissões de formulários estáticos e encaminha por e-mail) — a
+  próprio, o envio usa o FormSubmit — a
   mensagem vai direto para o e-mail configurado abaixo, sem passar
   por nenhum armazenamento local.
   =================================================================== */
@@ -12,11 +11,6 @@ window.App = window.App || {};
 
 App.Feedback = (function () {
 
-  // ⚠️ CONFIGURAÇÃO NECESSÁRIA ANTES DE PUBLICAR O SITE ⚠️
-  // Troque pelo e-mail de quem vai receber os feedbacks. Na primeira mensagem
-  // recebida, o FormSubmit manda um e-mail de confirmação para este endereço —
-  // clique no link de ativação uma única vez para começar a receber as próximas
-  // mensagens automaticamente. Veja o README para o passo a passo completo.
   const EMAIL_DESTINO_FEEDBACK = "stevanmoises67@gmail.com";
 
   const ROTULOS_CATEGORIA = {
